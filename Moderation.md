@@ -20,11 +20,10 @@
 | `purge` | `<quantity> [user]` | Purges a number of messages from the chat. | 🛡️ |
 | `lock` | `[duration]` |  Locks a channel. | 🛡️ |
 | `unlock` |  | Unlocks a channel. | 🛡️ |
-| `addmod` | `<role>` | Adds a moderator role. | 👑 |
-| `removemod` | `<role>`| Removes a moderator role.| 👑 |
-| `listmods` | | Displays a list of moderator roles. | 🛡️ |
+| `modrole` | `[add/remove]` | Adds or removes a moderator role. | 👑 |
 | `modlogs` | `[channel/disable]` | Sets or disables modlogs. | 👑 |
-| `warndecay` | `<duration>` | Sets the decay duration for warnings. | 👑 |
+| `warndecay` | `[duration]` | Sets the decay duration for warnings. | 👑 |
+| `notify` | `[channel/DM]` | Sets the notification method for punishments. | 👑 |
 
 ## Settings
 
@@ -33,3 +32,4 @@
 | modroles | None | Which roles should have moderator permissions? |
 | modlogs | Disabled | The channel where mod logs will be displayed. |
 | warndecay | 7d | How long do warnings take to fall off? |
+| pnotifs | DM | Where should users be notified of their punishment? |
