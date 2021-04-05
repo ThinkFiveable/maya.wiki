@@ -7,10 +7,6 @@
 | `ping` | | Shows the latency of the bot. | ♾️ |
 | `info` | | Shows information about the bot. | ♾️ |
 | `prefix`| `[new prefix]` | Displays or sets the bot prefix. | ♾️ 👑 |
-| `settings` | `[setting] [value] ` | View or update settings. | 👑 |
-| `disable` | `[command/module]` | Disables a command or category. | 👑 |
-| `enable` | `[command/module]` | Enables a command or category. | 👑 |
-| `setup` | `[module]` | Starts a setup walkthrough. | 👑 |
 
 ## Settings
 
