@@ -1,6 +1,5 @@
 ## Overview
-This module can be used to interact with bot settings. Modules may have additional commands to interact with specific settings.
-
+This is a simple module that can be used to interact with bot settings. Modules may have additional commands to interact with its own settings.
 ## Commands
 <sub>**Permissions:** 🛠️ Bot Owner | 👑 Server Manager | 🛡️ Moderator | ♾️ Everyone</sub>
 
