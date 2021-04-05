@@ -1,13 +1,15 @@
-## Code of Conduct
+## Where to Start
+
+### Open an Issue
 
 
-## Open an Issue
+### Fork the Repo
+
+
+### Submit a Pull Request
 
 
 ## Structure & Packages
 
 
 ## Style & Conventions
-
-
-## Pull Request
