@@ -10,5 +10,6 @@
 * [Suggestions](https://github.com/cnnor/Maya/wiki/Suggestions)
 * [Roles](https://github.com/cnnor/Maya/wiki/Roles)
 * [Auto-Moderator](https://github.com/cnnor/Maya/wiki/Auto-Moderator)
+* [Tags](https://github.com/cnnor/Maya/wiki/Tags)
 * [Tools](https://github.com/cnnor/Maya/wiki/Tools)
 * [Fun](https://github.com/cnnor/Maya/wiki/Fun)
