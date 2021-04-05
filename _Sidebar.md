@@ -6,6 +6,7 @@
 ### 🤖 Features
 * General
 * Moderation
+* Reports
 * Suggestions
 * Roles
 * Auto-Moderator
