@@ -1,6 +1,3 @@
-
-***
-
 <p align="center">
   <b>Read the contribution guide <a href="https://github.com/cnnor/Maya/wiki/Contribution-Guide">here</a></b>
   <br/>
