@@ -7,6 +7,7 @@
 |       Command       |        Usage        |           Description           | Permission |
 | ------------------- | ------------------- | ------------------------------- | ---------- |
 | `history` | `[user]` | Shows a list of previous infractions. | ♾️ 🛡️ |
+| `whois` | `<user>` | Shows information about an account. | 🛡️ |
 | `kick` | `<user> <reason>` | Removes a user from the server. | 🛡️ |
 | `warn` | `<user> <reason>` | Issues a warning. | 🛡️ |
 | `mute` | `<user> <duration> <reason>` | Mutes a user. | 🛡️ |
