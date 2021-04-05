@@ -1,13 +1,13 @@
-Code of Conduct
+## Code of Conduct
 
 
-Open an Issue
+## Open an Issue
 
 
-Coding Conventions
+## Structure & Packages
 
 
-Commit Conventions
+## Style & Conventions
 
 
-Pull Request
+## Pull Request
